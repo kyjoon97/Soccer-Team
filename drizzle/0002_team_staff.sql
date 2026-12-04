@@ -1,0 +1,1 @@
+ALTER TABLE members ADD COLUMN is_staff INTEGER NOT NULL DEFAULT 0 CHECK (is_staff IN (0, 1));
