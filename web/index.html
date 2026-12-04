@@ -1,0 +1,10 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff"><title>터치라인 · 축구 팀 매니저</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="/manifest.webmanifest"><script defer src="app.js"></script><script defer src="community.js"></script><script defer src="branding.js"></script><script defer src="roster-bulk.js"></script><script defer src="team-settings.js"></script><script defer src="club.js"></script></head>
+<body><header><div class="top header-row"><div class="header-brand"><button type="button" class="screen-back" data-action="screen-back" aria-label="뒤로가기" disabled><span aria-hidden="true"></span></button><a class="brand" href="/" data-view="home"><span class="team-mark" aria-hidden="true" hidden></span><span class="team-brand-name">내 팀</span></a></div><div class="team"><select id="teams" aria-label="팀 전환" hidden></select></div><div class="clubbar" id="clubbar"></div></div><nav class="top" aria-label="주 메뉴"><button data-view="home">홈</button><button data-view="board">스쿼드</button><button data-view="matches">경기 일정</button><button data-view="posts">게시판</button><button data-view="polls">투표</button><button data-view="roster">선수단</button><button data-view="records">경기 기록</button><button data-view="ranking">시즌 랭킹</button><button data-view="staff" hidden>운영진</button></nav></header><main id="main"></main>
+<nav class="mobile-nav" aria-label="모바일 주 메뉴">
+  <button type="button" data-view="home"><span aria-hidden="true">🏠</span>홈</button>
+  <button type="button" data-view="matches"><span aria-hidden="true">🗓️</span>일정</button>
+  <button type="button" data-view="posts"><span aria-hidden="true">📣</span>게시판</button>
+  <button type="button" data-view="polls"><span aria-hidden="true">🗳️</span>투표</button>
+  <button type="button" data-view="ranking"><span aria-hidden="true">🏆</span>랭킹</button>
+  <button type="button" data-view="more"><span aria-hidden="true">⋯</span>더보기</button>
+</nav><dialog id="dialog"><form id="form"></form></dialog><div id="toast" role="status"></div></body></html>
